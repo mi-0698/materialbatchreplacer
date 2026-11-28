@@ -1,0 +1,29 @@
+{
+  "name": "MaterialBatchReplacer",
+  "id": "com.mi-0698.materialbatchreplacer",
+  "url": "https://mi-0698.github.io/materialbatchreplacer/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.materialbatchreplacer": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.materialbatchreplacer",
+          "version": "1.0.0",
+          "displayName": "MaterialBatchReplacer",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/materialbatchreplacer/releases/download/v1.0.0/com.mi-0698.materialbatchreplacer-1.0.0.zip",
+          "zipSHA256": "f53e7b19a4462bee5f87d8625306c3e0938cfaf5bf79aa9a028b718e62889bb4"
+        }
+      }
+    }
+  }
+}
