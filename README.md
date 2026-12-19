@@ -1,6 +1,6 @@
 # MaterialBatchReplacer
 
-Unity / VRChat tool package.
+共通するマテリアルを一括で置き換えれます
 
 ## Package Info
 - **Package Name**: `com.mi-0698.materialbatchreplacer`
